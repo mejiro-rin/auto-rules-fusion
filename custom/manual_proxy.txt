@@ -151,5 +151,10 @@ mc-heads.net
 piston-data.mojang.com
 resources.download.minecraft.net
 
+# Tailscale
+DOMAIN-SUFFIX,tailscale.com,PROXY
+DOMAIN-SUFFIX,tailscale.io,PROXY
+IP-CIDR,100.64.0.0/10,TAILSCALE,no-resolve
+
 # Telegram
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Shadowrocket/Telegram/Telegram.list

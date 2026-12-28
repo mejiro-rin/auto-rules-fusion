@@ -39,6 +39,9 @@ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master
 # Nvidia
 nvidia.com
 
+# MeiTuan
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Shadowrocket/MeiTuan/MeiTuan.list
+
 # XiaoHongShu
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Shadowrocket/XiaoHongShu/XiaoHongShu.list
 
